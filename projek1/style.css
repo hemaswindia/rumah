@@ -1,0 +1,290 @@
+*,
+html{
+    margin: 0%;
+    padding: 0%;
+}
+
+body{
+    background-color: rgb(65, 36, 36);
+}
+
+.container-navbar{
+    background-color: rgb(0, 0, 0);
+    width: 100%;
+    height: 100px;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+.ul-navbar{
+    margin: 0%;
+    padding: 0%;
+    height: 90px;
+    display: flex;
+   justify-content: center;
+   align-items: center;
+ 
+  
+}
+
+.li-navbar{
+    border-color: rgb(0, 0, 0) ;
+    padding: 20px;
+    margin: 5px;
+    border: 1px;
+    list-style-type: none;
+    font-size: x-large;
+    
+}
+
+.li-navbar:hover{
+    background-color: rgb(228, 23, 23); 
+}
+
+.a-navbar{
+    color: white;
+}
+
+.container-content {
+    margin-top: 100px;
+    display: flex;
+    justify-content: center; /* Gambar di tengah */
+    align-items: center;
+    gap: 100px;              /* Jarak antar gambar */
+    width: 90%;            /* Container harus penuh */
+    height: 100%;
+    margin-right: 100px;
+    margin-left: 100px;
+}
+
+
+.container-footer{
+    background-color: azure;
+    margin-top: 100px;
+     width: 100%;
+    padding: 0%;
+    height: 200px;
+    gap: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+.body-rumah {
+    background-color: rgb(33, 37, 38);
+    margin: 0%;
+    padding: 0%;
+}
+
+.container-rumah {
+    background-color: rgb(247, 247, 247);
+    width: 100%;
+    height: 100px;
+    
+    
+
+    
+    /* AKTIFKAN FLEXBOX */
+    display: flex;
+    
+    /* POSISI HORIZONTAL (Kiri-Kanan) */
+    justify-content: center; 
+    
+    /* POSISI VERTIKAL (Atas-Bawah) */
+    align-items: center;
+}
+
+.h1-rumah {
+    color: rgb(0, 0, 0);
+    font-size: x-large;
+    margin: 0; /* Menghilangkan margin bawaan h1 agar benar-benar di tengah */
+}
+
+.content-deskripsi {
+    background-color: rgb(55, 46, 46);
+    padding: 20px;
+}
+
+/* Membuat sub-judul tepat di tengah */
+.sub-judul {
+    color: white;
+    text-align: center;
+    font-family: sans-serif;
+    margin-bottom: 10px;
+}
+
+.wrapper-teks {
+    
+    /* 1. Tentukan lebar kotak teksnya (jangan 100% agar bisa ke tengah) */
+    max-width: 300px; 
+    
+    /* 2. margin: auto akan menghitung sisa ruang di kiri dan kanan secara otomatis */
+    margin-left: auto;
+    margin-right: auto;
+
+    /* 3. Pastikan teks di dalamnya tetap rata kiri */
+    text-align: left; 
+}
+.deskripsi-rumah {
+    color: white;
+    line-height: 1;
+    font-family: Arial, sans-serif;
+    margin-bottom: 10px;
+}
+
+.footer-deskripsi {
+    background-color: aliceblue; /* Sekarang warna ini akan terlihat jelas */
+    padding: 40px 20px;
+    width: 100%;
+}
+
+.wrapper-footer {
+    /* Menentukan lebar kotak (ubah ke 500px agar teks tidak terlalu bertumpuk) */
+    max-width: 600px; 
+    
+    /* Mengetengahkan kotak di layar */
+    margin-left: auto;
+    margin-right: auto;
+
+    /* Teks di dalamnya tetap rata kiri agar rapi */
+    text-align: left; 
+}
+
+.footer-rumah {
+    color: rgb(13, 12, 12);
+    /* Naikkan line-height agar teks penjelasan yang panjang tidak rapat */
+    line-height: 1.6; 
+    font-family: Arial, sans-serif;
+    margin-bottom: 12px;
+}
+
+.navbar-gambar {
+    display: grid;
+    /* Membuat 3 kolom dengan ukuran yang sama */
+    grid-template-columns: repeat(3, 1fr); 
+    /* Memberikan jarak antar gambar (atas, bawah, kiri, kanan) */
+    gap: 20px; 
+    /* Memberikan ruang di pinggir layar */
+    padding: 20;
+}
+
+.navbar-gambar img {
+    margin-left: 20px;
+    margin-top: 20px;
+    margin-right: 20px ;
+    margin-bottom: 20px;
+    width: 100%; /* Gambar akan mengikuti lebar kolom grid */
+    height: 200px; /* Anda bisa tentukan tinggi tetap agar rapi */
+    object-fit: cover; /* Agar gambar tidak gepeng saat ukurannya dipaksa */
+    border-radius: 8px; /* Opsional: agar sudut gambar tumpul */
+}
+
+.card{
+    flex-direction: column;
+    align-items: center;
+    display: flex;
+    text-align: center;
+    font-size: x-large;
+    color: white;
+    margin-bottom: 20px;
+}
+
+.body-book{
+    background-color: aliceblue;
+}
+
+.container-book{
+    background-color: rgb(62, 58, 58);
+    margin: 50px;
+    padding: 50px;
+    margin-left: 100;
+    margin-right: 50px;
+}
+
+.ul-book{
+
+}
+
+.li-book{
+    justify-content: center;
+    align-items: center;
+    color: white;
+    display: flex;
+    font-size: xx-large;
+    
+}
+
+.p-book{
+     justify-content: center;
+    align-items: center;
+    color: white;
+    display: flex;
+    margin-top: 15px;
+    font-size: larger;
+}
+
+/* Atur kontainernya */
+.content-book {
+    background-color: rgb(63, 42, 42);
+    padding: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+    width: 550x;
+    margin-top: 50px;
+    margin-left: 50px;
+    margin-right: 50px;
+}
+
+/* Atur ukuran link-nya (pembungkus gambar) */
+.content-book a {
+    color: rgb(255, 255, 255);
+    width: 150px; /* Gunakan ukuran pasti (pixel) agar tidak membesar liar */
+    display: block; /* Memastikan link membungkus gambar dengan sempurna */
+}
+
+/* Atur gambarnya agar selalu mengikuti ukuran link-nya */
+.content-book a img {
+    width: 100%;  /* Gambar akan selebar 150px mengikuti induknya (tag <a>) */
+    height: auto; /* Agar tidak gepeng */
+}
+.content-book a img:hover {
+    transform: scale(1.1); /* Gambar membesar 10% saat disentuh kursor */
+    filter: brightness(90%); /* Sedikit menggelap agar terlihat interaktif */
+}
+
+/* Gunakan selector ini agar lebih kuat */
+.content-book a span {
+    color: white !important;   /* Tambahkan !important jika tetap membandel */
+    text-decoration: none;
+    display: block;            /* Memastikan warna mengisi ruang teks */
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+
+/* 5. Efek Hover (Saat disentuh kursor) */
+.content-book a:hover {
+    transform: scale(1.1);   /* Gambar & Tulisan membesar bersamaan */
+}
+
+.content-book a:hover img {
+    filter: brightness(1.2); /* Gambar jadi sedikit lebih terang */
+}
+.footer-book{
+    background-color: rgb(77, 77, 108);
+    margin-top: 50px;
+    margin-left: 50px;
+    margin-right: 50px;
+    padding: 50px;
+    margin-bottom: 50px;
+}
+
+.h1-book{
+    color: white;
+    justify-content: center;
+    display: flex;
+}
